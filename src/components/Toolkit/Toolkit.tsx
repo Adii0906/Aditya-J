@@ -5,7 +5,7 @@ import { Section } from '../ui/Section';
 
 export function Toolkit() {
   return (
-    <Section id="toolkit" index="03" label="TOOLKIT">
+    <Section id="toolkit" index="04" label="TOOLKIT">
       <dl>
         {toolkit.map((row, i) => (
           <Reveal key={row.group} delay={i * 0.06}>

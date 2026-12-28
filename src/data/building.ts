@@ -2,7 +2,7 @@
 
 export const currentlyBuilding = {
   name: 'DevStreak',
-  description: 'A GitHub commit streak Android application.', // TODO: confirm this is still current
+  description: 'A GitHub commit streak app for Android. Keeps developers accountable.',
   status: 'In progress',
-  link: null as string | null, // TODO: repo URL
+  link: 'https://devstreak-website.vercel.app/' as string | null,
 };

@@ -3,7 +3,9 @@ import { Achievements } from '@/components/Achievements';
 import { Contact } from '@/components/Contact';
 import { CurrentlyBuilding } from '@/components/CurrentlyBuilding';
 import { Footer } from '@/components/Footer';
+import { Approach } from '@/components/Approach';
 import { Hero } from '@/components/Hero';
+import { Manifesto } from '@/components/Manifesto';
 import { Navbar } from '@/components/Navbar';
 import { OpenSource } from '@/components/OpenSource';
 import { Projects } from '@/components/Projects';
@@ -20,7 +22,9 @@ export default function Home() {
       <main id="main" className="relative">
         <Hero resumeHref={resumeHref} />
         <About />
+        <Manifesto />
         <Projects />
+        <Approach />
         <Toolkit />
         <Achievements />
         <OpenSource />

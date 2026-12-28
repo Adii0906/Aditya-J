@@ -5,9 +5,9 @@ export const site = {
   name: 'Aditya J.',
   shortName: 'AJ.',
   role: 'Self Grind Developer',
-  focus: ['Agentic AI', 'LLMs', 'RAG'],
+  focus: ['Agentic AI', 'Developer Tools', 'LLMs'],
   intro:
-    'I build AI applications and developer tools around LLMs, agentic workflows, and practical software systems.',
+    'I build agentic AI systems and developer tools with LLMs. Mostly Python, LangGraph, and whatever else the problem needs. Open to remote roles.',
 
   location: 'Bengaluru, India',
   city: 'Bengaluru',
@@ -17,7 +17,7 @@ export const site = {
   },
 
   availability: 'Open to internships',
-  openTo: ['AI engineering internships', 'Software engineering internships'],
+  openTo: ['AI engineering roles (remote)', 'Software engineering roles (remote)', 'Internships'],
 
   links: {
     github: 'https://github.com/Adii0906',
@@ -39,14 +39,14 @@ export const site = {
 export const navItems = [
   { id: 'about', label: 'About' },
   { id: 'work', label: 'Work' },
+  { id: 'approach', label: 'Approach' },
   { id: 'highlights', label: 'Highlights' },
-  { id: 'open-source', label: 'Open Source' },
   { id: 'contact', label: 'Contact' },
 ] as const;
 
 export const heroMeta = [
   { key: 'Based in', value: 'Bengaluru' },
-  { key: 'Focus', value: 'AI Engineering' },
-  { key: 'Stack', value: 'Python · React · LLMs' },
-  { key: 'Status', value: 'Open to internships' },
+  { key: 'Focus', value: 'Agentic AI · Dev Tools' },
+  { key: 'Stack', value: 'Python · LangGraph · React · LLMs' },
+  { key: 'Status', value: 'Open to remote roles' },
 ] as const;

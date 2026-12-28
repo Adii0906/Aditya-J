@@ -6,7 +6,7 @@ import { Section } from '../ui/Section';
 export function Contact() {
   const { links } = site;
   return (
-    <Section id="contact" index="08" label="CONTACT" className="pb-16 md:pb-20">
+    <Section id="contact" index="09" label="CONTACT" className="pb-16 md:pb-20">
       <RevealText
         as="p"
         text={"LET'S BUILD\nSOMETHING."}
@@ -16,8 +16,8 @@ export function Contact() {
       <div className="mt-12 grid gap-12 md:mt-16 md:grid-cols-12 md:gap-8">
         <Reveal className="md:col-span-6">
           <p className="max-w-[32rem] text-lg leading-relaxed text-paper/85 md:text-xl">
-            Looking for an AI engineering internship where I can work on real products, systems and
-            intelligent workflows.
+            Looking for a remote role where I can work on agentic AI, developer tools, or
+            anything where LLMs meet real engineering problems.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             {links.email ? (

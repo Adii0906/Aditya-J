@@ -4,7 +4,7 @@ import { Section } from '../ui/Section';
 
 export function WhyMe() {
   return (
-    <Section id="why" index="07" label="WHY WORK WITH ME">
+    <Section id="why" index="08" label="WHY WORK WITH ME">
       <ol>
         {whyPoints.map((point, i) => (
           <li key={point} className="rule-row">

@@ -29,7 +29,7 @@ export function Hero({ resumeHref }: { resumeHref: string | null }) {
             <span className="absolute inset-0 animate-ping rounded-full bg-cyan opacity-60 motion-reduce:hidden" />
             <span className="relative h-1.5 w-1.5 rounded-full bg-cyan" />
           </span>
-          <ScrambleText text="[ AVAILABLE FOR INTERNSHIPS ]" trigger="mount" duration={700} />
+          <ScrambleText text="[ OPEN TO REMOTE ROLES ]" trigger="mount" duration={700} />
         </p>
       </motion.div>
 

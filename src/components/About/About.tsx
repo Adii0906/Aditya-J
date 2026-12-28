@@ -4,8 +4,14 @@ import { Section } from '../ui/Section';
 
 const info = [
   { key: 'Education', lines: [site.education.degree, site.education.institute] },
-  { key: 'Current focus', lines: ['Agentic AI / LLM Applications / RAG'] },
+  { key: 'Current focus', lines: ['Agentic AI / LLM Workflows / Developer Tools'] },
   { key: 'Location', lines: [site.location] },
+];
+
+const stats = [
+  { number: '1500+', label: 'PyPI downloads' },
+  { number: '145+', label: 'Extension users' },
+  { number: '6+', label: 'Merged PRs' },
 ];
 
 export function About() {
@@ -17,13 +23,27 @@ export function About() {
         className="max-w-[18ch] text-[clamp(2.1rem,6.2vw,5.25rem)] font-medium leading-[0.98] tracking-[-0.045em] text-paper md:max-w-none"
       />
 
+      <Reveal>
+        <div className="mt-10 grid grid-cols-3 gap-4 border border-line bg-scrim/30 p-4 md:mt-14 md:gap-8 md:p-6">
+          {stats.map((s) => (
+            <div key={s.label} className="text-center md:text-left">
+              <p className="font-mono text-2xl font-semibold tracking-tight text-cyan md:text-4xl">{s.number}</p>
+              <p className="label mt-1 text-faint">{s.label}</p>
+            </div>
+          ))}
+        </div>
+      </Reveal>
+
       <div className="mt-14 grid gap-12 md:mt-20 md:grid-cols-12 md:gap-8">
         <Reveal className="md:col-span-6 lg:col-span-5">
           <div className="space-y-5 text-base leading-relaxed text-paper/85 md:text-lg">
             <p>
-              I&apos;m a self-driven developer with a few oddly specific ideas always in the queue.
-              I like trying unfamiliar tools and tech stacks, building the weird version first,
-              then breaking, debugging, and figuring it out until it works. My{' '}
+              Self-grind developer. I build agentic AI systems and developer tools&mdash;mostly
+              with Python, LangChain, LangGraph, and FastAPI. React and TypeScript when things
+              need a face. I pick up whatever the problem needs and figure it out along the way.
+            </p>
+            <p>
+              I like building things that actually get used. My{' '}
               <a
                 href={site.links.github}
                 target="_blank"
@@ -32,16 +52,8 @@ export function About() {
               >
                 GitHub
               </a>{' '}
-              is the trail: practical projects, unconventional experiments, and plenty learned by
-              building instead of following another tutorial.
-            </p>
-            <p>
-              I build agentic AI applications with Python, LangChain, LangGraph, and FastAPI—from
-              agents and multi-step workflows to REST APIs and backend systems. The frameworks are
-              tools; solid software engineering makes them useful.
-            </p>
-            <p>
-              I take ideas past the prototype.{' '}
+              is a mix of practical projects, weird experiments, and stuff I learned by
+              breaking things instead of watching tutorials.{' '}
               <a
                 href="https://devstreak-website.vercel.app/"
                 target="_blank"
@@ -50,7 +62,7 @@ export function About() {
               >
                 DevStreak
               </a>{' '}
-              is a developer app I&apos;ve put in friends&apos; hands to test.{' '}
+              is in friends&apos; hands.{' '}
               <a
                 href="https://contriblyy-xgkj.vercel.app/"
                 target="_blank"
@@ -59,8 +71,10 @@ export function About() {
               >
                 Contribly
               </a>{' '}
-              checks whether open-source issues are truly available and worth pursuing. I like
-              making things people can actually use.
+              finds open-source issues worth your time.
+            </p>
+            <p>
+              Currently looking for remote roles in AI engineering or software engineering.
             </p>
           </div>
         </Reveal>

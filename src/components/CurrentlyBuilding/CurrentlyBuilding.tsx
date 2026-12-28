@@ -7,7 +7,7 @@ import { Section } from '../ui/Section';
 export function CurrentlyBuilding() {
   const b = currentlyBuilding;
   return (
-    <Section id="building" index="06" label="CURRENTLY BUILDING">
+    <Section id="building" index="07" label="CURRENTLY BUILDING">
       <Reveal>
         <div className="grid gap-6 border border-line bg-scrim/35 p-5 md:grid-cols-12 md:gap-8 md:p-8">
           <div className="md:col-span-7">

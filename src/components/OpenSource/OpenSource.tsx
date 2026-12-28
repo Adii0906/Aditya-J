@@ -10,7 +10,7 @@ export function OpenSource() {
   const handle = site.links.githubHandle;
 
   return (
-    <Section id="open-source" index="05" label="OPEN SOURCE">
+    <Section id="open-source" index="06" label="OPEN SOURCE">
       <div className="grid gap-12 md:grid-cols-12 md:gap-8">
         <div className="md:col-span-5">
           <p className="text-[clamp(1.75rem,4vw,3rem)] font-medium leading-[1.02] tracking-[-0.04em] text-paper">

@@ -4,7 +4,7 @@ import { Section } from '../ui/Section';
 
 export function Achievements() {
   return (
-    <Section id="highlights" index="04" label="HIGHLIGHTS">
+    <Section id="highlights" index="05" label="HIGHLIGHTS">
       <Reveal>
         <ul>
           {achievements.map((a, i) => {

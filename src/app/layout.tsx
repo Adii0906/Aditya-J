@@ -8,7 +8,7 @@ import { themeInitScript } from '@/lib/theme';
 import { Providers } from './providers';
 import './globals.css';
 
-const description = `${site.name} builds AI applications and developer tools around LLMs, agentic workflows and RAG. Based in Bengaluru.`;
+const description = `${site.name} — self-grind developer building agentic AI systems and developer tools with LLMs. Based in Bengaluru.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.links.portfolio),

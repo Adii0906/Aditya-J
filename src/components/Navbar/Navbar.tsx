@@ -10,7 +10,7 @@ import { ScrambleText } from '../ui/ScrambleText';
 import { ThemeToggle } from '../ui/ThemeToggle';
 
 // Every section on the page, so the indicator clears on sections that are not in the nav.
-const ids = ['about', 'work', 'toolkit', 'highlights', 'open-source', 'building', 'why', 'contact'] as const;
+const ids = ['about', 'manifesto', 'work', 'approach', 'toolkit', 'highlights', 'open-source', 'building', 'why', 'contact'] as const;
 
 export function Navbar({ resumeHref }: { resumeHref: string | null }) {
   const [scrolled, setScrolled] = useState(false);
